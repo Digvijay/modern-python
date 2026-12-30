@@ -449,7 +449,7 @@ env -i PATH=/usr/bin:/bin ~/practice/01/current/bin/python ~/practice/01/report.
 ```
 
 ```text
-Python 3.15.2 at /home/vscode/practice/01/envs/20261230-020929/bin/python
+Python 3.15.2 at /home/vscode/practice/01/envs/20261230-030111-ylnc/bin/python
 site         birds
 ---------  -------
 north bay       12
