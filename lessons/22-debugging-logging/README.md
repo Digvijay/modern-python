@@ -134,10 +134,10 @@ uv run python lessons/22-debugging-logging/crash.py
 ```text
 ('small', 3)
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/crash.py", line 15, in parse_line
+  File "/workspaces/modern-python/lessons/22-debugging-logging/crash.py", line 15, in parse_line
     return size_of(bird), int(count)
            ~~~~~~~^^^^^^
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/crash.py", line 9, in size_of
+  File "/workspaces/modern-python/lessons/22-debugging-logging/crash.py", line 9, in size_of
     return KNOWN[bird]
            ~~~~~^^^^^^
 KeyError: 'hreon'
@@ -145,13 +145,13 @@ KeyError: 'hreon'
 The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/crash.py", line 25, in <module>
+  File "/workspaces/modern-python/lessons/22-debugging-logging/crash.py", line 25, in <module>
     main()
     ~~~~^^
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/crash.py", line 22, in main
+  File "/workspaces/modern-python/lessons/22-debugging-logging/crash.py", line 22, in main
     print(parse_line(number, line))
           ~~~~~~~~~~^^^^^^^^^^^^^^
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/crash.py", line 17, in parse_line
+  File "/workspaces/modern-python/lessons/22-debugging-logging/crash.py", line 17, in parse_line
     raise ReportError(f"line {number}: unknown bird {bird!r}") from error
 ReportError: line 2: unknown bird 'hreon'
 ```
@@ -215,7 +215,7 @@ printf 'p counts\np total\np 100 * 5 // 8\ncontinue\n' | uv run python lessons/2
 ```
 
 ```text
-> /workspaces/Modern-Python/lessons/22-debugging-logging/stepper.py(3)share()
+> /workspaces/modern-python/lessons/22-debugging-logging/stepper.py(3)share()
 -> breakpoint()
 (Pdb) {'robin': 3, 'wren': 5, 'total': 8}
 (Pdb) 16
@@ -260,7 +260,7 @@ kill $PID
 ```
 
 ```text
-> /workspaces/Modern-Python/lessons/22-debugging-logging/counting.py(6)count_one()
+> /workspaces/modern-python/lessons/22-debugging-logging/counting.py(6)count_one()
 -> time.sleep(0.05)
 (Pdb) 72
 (Pdb) 
@@ -317,7 +317,7 @@ kill $PID
 ```
 
 ```text
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/waiting.py", line 14, in worker
+  File "/workspaces/modern-python/lessons/22-debugging-logging/waiting.py", line 14, in worker
     totals[bird] += 1
     ~~~~~~^^^^^^
 KeyError: 'heron'
@@ -337,8 +337,8 @@ Timeout (0:00:02)!
 Thread 0x0000fd1dbba5d4c0 [python] (most recent call first):
   File "/usr/local/lib/python3.15/threading.py", line 363 in wait
   File "/usr/local/lib/python3.15/queue.py", line 105 in join
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/waiting.py", line 25 in main
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/waiting.py", line 29 in <module>
+  File "/workspaces/modern-python/lessons/22-debugging-logging/waiting.py", line 25 in main
+  File "/workspaces/modern-python/lessons/22-debugging-logging/waiting.py", line 29 in <module>
 ```
 
 Careful, the order is reversed here: "most recent call **first**". pytest uses the same module: with
@@ -406,13 +406,13 @@ robins: 5
 2026-12-30 00:26:52,321 DEBUG   quiet_reader: read 4 lines from report.txt
 2026-12-30 00:26:52,322 ERROR   bird_import: line 2 skipped: 'heron; 1'
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/fixed.py", line 21, in import_report
+  File "/workspaces/modern-python/lessons/22-debugging-logging/fixed.py", line 21, in import_report
     totals[bird.strip()] += count
     ~~~~~~^^^^^^^^^^^^^^
 KeyError: 'heron'
 2026-12-30 00:26:52,346 ERROR   bird_import: line 3 skipped: 'wren; three'
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/22-debugging-logging/fixed.py", line 18, in import_report
+  File "/workspaces/modern-python/lessons/22-debugging-logging/fixed.py", line 18, in import_report
     count = int(text)
 ValueError: invalid literal for int() with base 10: ' three'
 2026-12-30 00:26:52,349 WARNING bird_import: import finished, 2 lines skipped

@@ -297,7 +297,7 @@ uv run pytest -q lessons/21-testing/test_shared.py::test_we_start_with_two
 ```
 
 ```text
-/workspaces/Modern-Python/lessons/21-testing/test_shared.py:15: AssertionError: assert 3 == 2
+/workspaces/modern-python/lessons/21-testing/test_shared.py:15: AssertionError: assert 3 == 2
 1 failed, 1 passed in 7.45s
 .                                                                        [100%]
 1 passed in 3.51s
@@ -326,7 +326,7 @@ uv run pytest -q --tb=line lessons/21-testing/test_surroundings.py
 ```
 
 ```text
-/workspaces/Modern-Python/lessons/21-testing/test_surroundings.py:46: TypeError: cannot set 'today' attribute of immutable type 'datetime.date'
+/workspaces/modern-python/lessons/21-testing/test_surroundings.py:46: TypeError: cannot set 'today' attribute of immutable type 'datetime.date'
 1 failed, 5 passed in 2.19s
 ```
 
@@ -380,7 +380,7 @@ uv run pytest -q --tb=line lessons/21-testing/test_where.py
 ```
 
 ```text
-/workspaces/Modern-Python/lessons/21-testing/test_where.py:8: AssertionError: assert 'REAL WEATHER FOR NORTH BAY' == 'FOG'
+/workspaces/modern-python/lessons/21-testing/test_where.py:8: AssertionError: assert 'REAL WEATHER FOR NORTH BAY' == 'FOG'
 1 failed, 1 passed in 1.20s
 ```
 
@@ -399,7 +399,7 @@ uv run pytest -q --tb=line lessons/21-testing/test_leak.py
 ```
 
 ```text
-/workspaces/Modern-Python/lessons/21-testing/test_leak.py:12: AssertionError: assert 'FOG' == 'REAL WEATHER FOR NORTH BAY'
+/workspaces/modern-python/lessons/21-testing/test_leak.py:12: AssertionError: assert 'FOG' == 'REAL WEATHER FOR NORTH BAY'
 1 failed, 1 passed in 0.79s
 ```
 
@@ -553,7 +553,7 @@ PYTHONHASHSEED=2 uv run pytest -q --tb=line lessons/21-testing/test_order.py
 
 ```text
 1 passed in 0.53s
-/workspaces/Modern-Python/lessons/21-testing/test_order.py:6: AssertionError: assert ['wren', 'robin'] == ['robin', 'wren']
+/workspaces/modern-python/lessons/21-testing/test_order.py:6: AssertionError: assert ['wren', 'robin'] == ['robin', 'wren']
 1 failed in 0.75s
 ```
 

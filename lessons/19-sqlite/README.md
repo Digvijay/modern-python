@@ -272,7 +272,7 @@ uv run python lessons/19-sqlite/values.py
 ```
 
 ```text
-/workspaces/Modern-Python/lessons/19-sqlite/values.py:21: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+/workspaces/modern-python/lessons/19-sqlite/values.py:21: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
   db.execute("INSERT INTO visit (day) VALUES (?)", (date(2026, 6, 15),))
 loose: [('many', 'text')]
 exact: cannot store TEXT value in INTEGER column exact.count

@@ -294,7 +294,7 @@ uv run python lessons/13-errors-cleanup/finally_return.py
 ```
 
 ```text
-/workspaces/Modern-Python/lessons/13-errors-cleanup/finally_return.py:7: SyntaxWarning: 'return' in a 'finally' block
+/workspaces/modern-python/lessons/13-errors-cleanup/finally_return.py:7: SyntaxWarning: 'return' in a 'finally' block
   return text
 loaded: ''
 ```
@@ -337,7 +337,7 @@ uv run python lessons/13-errors-cleanup/chain.py
 
 ```text
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/13-errors-cleanup/chain.py", line 8, in parse
+  File "/workspaces/modern-python/lessons/13-errors-cleanup/chain.py", line 8, in parse
     return bird, int(count)
                  ~~~^^^^^^^
 ValueError: invalid literal for int() with base 10: 'many'
@@ -345,10 +345,10 @@ ValueError: invalid literal for int() with base 10: 'many'
 The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/13-errors-cleanup/chain.py", line 15, in <module>
+  File "/workspaces/modern-python/lessons/13-errors-cleanup/chain.py", line 15, in <module>
     parse(row)
     ~~~~~^^^^^
-  File "/workspaces/Modern-Python/lessons/13-errors-cleanup/chain.py", line 10, in parse
+  File "/workspaces/modern-python/lessons/13-errors-cleanup/chain.py", line 10, in parse
     raise ImportFailed(f"no number for {bird}") from error
 ImportFailed: no number for teal
 in row 2 of marsh.csv
@@ -537,7 +537,7 @@ uv run python lessons/13-errors-cleanup/warn.py
 ```
 
 ```text
-/workspaces/Modern-Python/lessons/13-errors-cleanup/warn.py:9: DeprecationWarning: old_total is replaced by sum and goes next year
+/workspaces/modern-python/lessons/13-errors-cleanup/warn.py:9: DeprecationWarning: old_total is replaced by sum and goes next year
   print(old_total([3, 2]))
 5
 ```

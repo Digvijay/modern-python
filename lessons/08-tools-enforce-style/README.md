@@ -415,9 +415,9 @@ mean: 95 share of the harbour: 81%
 Found 1 error (1 fixed, 0 remaining).
 All checks passed!
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/.scratch-08/report.py", line 3, in <module>
+  File "/workspaces/modern-python/.scratch-08/report.py", line 3, in <module>
     from common import mean, share
-ImportError: cannot import name 'mean' from 'common' (/workspaces/Modern-Python/.scratch-08/common.py)
+ImportError: cannot import name 'mean' from 'common' (/workspaces/modern-python/.scratch-08/common.py)
 ```
 
 `common.py` does not use `mean`, so the import went away as unused. The linter is satisfied, and the program no

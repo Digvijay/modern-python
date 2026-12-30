@@ -126,9 +126,9 @@ uv run python lessons/02-how-python-runs/raffle.py
 
 ```text
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/02-how-python-runs/raffle.py", line 5, in <module>
+  File "/workspaces/modern-python/lessons/02-how-python-runs/raffle.py", line 5, in <module>
     import draft
-  File "/workspaces/Modern-Python/lessons/02-how-python-runs/draft.py", line 12, in <module>
+  File "/workspaces/modern-python/lessons/02-how-python-runs/draft.py", line 12, in <module>
     with open("sites.csv", encoding="utf-8") as file:
          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'sites.csv'
@@ -304,10 +304,10 @@ uv run python lessons/02-how-python-runs/clash/pick.py
 
 ```text
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/02-how-python-runs/clash/pick.py", line 3, in <module>
+  File "/workspaces/modern-python/lessons/02-how-python-runs/clash/pick.py", line 3, in <module>
     print(random.choice(["north bay", "mill pond"]))
           ^^^^^^^^^^^^^
-AttributeError: module 'random' has no attribute 'choice' (consider renaming '/workspaces/Modern-Python/lessons/02-how-python-runs/clash/random.py' since it has the same name as the standard library module named 'random' and prevents importing that standard library module)
+AttributeError: module 'random' has no attribute 'choice' (consider renaming '/workspaces/modern-python/lessons/02-how-python-runs/clash/random.py' since it has the same name as the standard library module named 'random' and prevents importing that standard library module)
 ```
 
 Recent versions explain the cause in the message; older ones stop after `'choice'`. Popular victims are
@@ -344,7 +344,7 @@ reading the counts
 done
 reading the counts
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/02-how-python-runs/typo.py", line 5, in <module>
+  File "/workspaces/modern-python/lessons/02-how-python-runs/typo.py", line 5, in <module>
     pritn("strict mode")
     ^^^^^
 NameError: name 'pritn' is not defined. Did you mean: 'print'?

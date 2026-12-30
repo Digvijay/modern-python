@@ -227,7 +227,7 @@ uv run python lessons/04-control-flow-comprehensions/pairs.py
 ```text
 [('gull', 4), ('tern', 9)]
 Traceback (most recent call last):
-  File "/workspaces/Modern-Python/lessons/04-control-flow-comprehensions/pairs.py", line 5, in <module>
+  File "/workspaces/modern-python/lessons/04-control-flow-comprehensions/pairs.py", line 5, in <module>
     print(list(zip(birds, counts, strict=True)))
           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ValueError: zip() argument 2 is shorter than argument 1

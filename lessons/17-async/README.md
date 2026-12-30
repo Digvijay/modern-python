@@ -129,7 +129,7 @@ uv run python lessons/17-async/forgotten.py 2>&1 | grep Warning
 ```text
 without await: coroutine
 with await:    11
-/workspaces/Modern-Python/lessons/17-async/forgotten.py:9: RuntimeWarning: coroutine 'ask' was never awaited
+/workspaces/modern-python/lessons/17-async/forgotten.py:9: RuntimeWarning: coroutine 'ask' was never awaited
 RuntimeWarning: Enable tracemalloc to get the object allocation traceback
 ```
 
