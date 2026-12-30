@@ -1,0 +1,7 @@
+title = "Bird count"
+zone = "Europe/Stockholm"
+season = { first = 2026-06-01, last = 2026-06-30 }
+starts = 05:30
+
+[limits]
+"golden plover" = 400

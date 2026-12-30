@@ -1,0 +1,6 @@
+report_id,volunteer,site,species,count,seen_at
+NB-001,Ana,North Bay,robin,3,2026-01-10T08:30:00+00:00
+NB-002,Ana,North Bay,wren,7,2026-01-10T08:45:00+00:00
+NB-003,Ben,North Bay,robin,2,2026-01-10T09:10:00+00:00
+NB-004,Ben,Old Harbour,heron,1,2026-01-10T10:05:00+00:00
+NB-005,Cleo,Old Harbour,wren,4,2026-01-10T10:20:00+00:00

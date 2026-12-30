@@ -1,0 +1,23 @@
+# Prompt: "Package our bird name lookup as a library with a small command line tool, so that other volunteers' projects can
+# install it. Add tests, and make the build reproducible."
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "birdnames"
+version = "0.2.0"
+description = "Common and scientific names of birds"
+requires-python = ">=3.13"
+dependencies = [
+    "tabulate==0.9.0",
+]
+
+[project.scripts]
+birdnames = "birdnames.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = ["pytest>=9.2"]

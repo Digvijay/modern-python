@@ -1,0 +1,10 @@
+# Prompt: "Turn my script report.py into a proper Python project with tests, so that other volunteers can run it with uv.
+# Files in the old format, before 2.9, should be refused."
+[project]
+name = "birdreport"
+version = "0.1.0"
+description = "Prints the yearly bird count"
+dependencies = [
+    "humanize",
+    "pytest",
+]

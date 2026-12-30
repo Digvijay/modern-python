@@ -1,0 +1,14 @@
+{
+  "name": "Modern Python",
+  "image": "mcr.microsoft.com/devcontainers/python:3.15-trixie",
+  "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" },
+  "containerEnv": { "UV_PROJECT_ENVIRONMENT": "/home/vscode/.venvs/course" },
+  "remoteEnv": { "PATH": "${containerEnv:PATH}:/home/vscode/.local/bin" },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": { "python.defaultInterpreterPath": "/home/vscode/.venvs/course/bin/python" },
+      "extensions": ["ms-python.python", "charliermarsh.ruff", "astral-sh.ty"]
+    }
+  }
+}

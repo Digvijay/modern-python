@@ -1,0 +1,4 @@
+format 2.10
+north bay,12400
+mill pond,3100
+old quarry,950

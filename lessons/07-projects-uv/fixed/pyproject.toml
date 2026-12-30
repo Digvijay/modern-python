@@ -1,0 +1,19 @@
+[project]
+name = "birdreport"
+version = "0.1.0"
+description = "Prints the yearly bird count"
+requires-python = ">=3.15"
+dependencies = [
+    "humanize>=4.10",
+    "packaging>=26",
+]
+
+[project.scripts]
+birdreport = "birdreport.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9.2"]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

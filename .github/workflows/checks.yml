@@ -1,0 +1,40 @@
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      lessons:
+        description: Lessons to run, for example 05-functions 09-type-hints. Empty runs them all.
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  repository:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/check_repo.py
+      - run: python3 scripts/build_glossary.py && git diff --exit-code GLOSSARY.md
+
+  # Private repositories have limited minutes. So this runs by itself only in a public repository. In a private
+  # one, start it from the Actions tab.
+  lessons:
+    if: github.event_name == 'workflow_dispatch' || github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: devcontainers/ci@v0.3
+        env:
+          LESSONS: ${{ inputs.lessons }}
+        with:
+          push: never
+          env: LESSONS
+          runCmd: bash scripts/verify_all.sh $LESSONS && bash capstone/check.sh solution
