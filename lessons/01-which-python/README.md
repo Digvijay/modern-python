@@ -420,7 +420,8 @@ with `[sys.executable, "-m", "pytest"]`. `uv run`, which lesson 07 explains, set
 [fixed.sh](fixed.sh) names the Python in every line where it matters. Here is its core:
 
 ```text
-new=envs/$(date +%Y%m%d-%H%M%S)
+mkdir -p envs
+new=$(mktemp -d "envs/$(date +%Y%m%d-%H%M%S)-XXXX")
 trap 'rm -rf "$new"' ERR
 uv venv --quiet --python 3.15 "$new"
 uv pip install --quiet --python "$new" tabulate==0.10.0

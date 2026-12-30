@@ -35,8 +35,7 @@ check "without a network the script fails" fails env UV_OFFLINE=1 UV_CACHE_DIR="
 check "the working environment is still in use" test "$before" = "$(readlink current)"
 check "and still works" says "north bay" current/bin/python report.py
 check "the failed one is removed" test 1 = "$(ls envs | wc -l)"
-sleep 1
-check "a second run succeeds" says "Setup complete" bash fixed.sh
+check "a second run succeeds, even within the same second" says "Setup complete" bash fixed.sh
 check "and moves the link" test "$before" != "$(readlink current)"
 for folder in "it's" "50%"; do
   mkdir "$folder"

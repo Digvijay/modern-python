@@ -7,8 +7,9 @@ case $PWD in
   *[\'%]*) echo "Move this folder: a ' or % in its path would break the cron line." >&2; exit 1 ;;
 esac
 
-# A new folder each time. If anything fails, it is removed, and the environment in use was never touched.
-new=envs/$(date +%Y%m%d-%H%M%S)
+# A new folder each time, also for two runs in one second. If anything fails, only the new folder is removed.
+mkdir -p envs
+new=$(mktemp -d "envs/$(date +%Y%m%d-%H%M%S)-XXXX")
 trap 'rm -rf "$new"' ERR
 uv venv --quiet --python 3.15 "$new"
 uv pip install --quiet --python "$new" tabulate==0.10.0
